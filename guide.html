@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plain-English guide to what AgentBuyNetwork looks for when listing sellers and data sources, with examples of good llms.txt files, public APIs, MCP servers, and crawler discovery settings.">
+    <title>AgentBuyNetwork | Agent-Ready Seller Guide (llms.txt, APIs, MCP)</title>
+    <link rel="canonical" href="https://agentbuynetwork.com/guide">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Agent-Ready Seller Guide",
+      "url": "https://agentbuynetwork.com/guide",
+      "description": "Plain-English guide to what AgentBuyNetwork looks for in llms.txt files, public APIs, MCP servers, and crawler discovery settings.",
+      "dateModified": "2026-12-07",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AgentBuyNetwork",
+        "url": "https://agentbuynetwork.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AgentBuyNetwork",
+        "legalName": "Sunkings LLC",
+        "email": "agentbuynetwork@gmail.com"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg-color: #ffffff;
+            --text-color: #222222;
+            --link-color: #0056b3;
+            --box-border: #cccccc;
+            --box-bg: #f4f4f4;
+            --label-color: #888888;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121212;
+                --text-color: #e0e0e0;
+                --link-color: #66b3ff;
+                --box-border: #444444;
+                --box-bg: #1e1e1e;
+                --label-color: #aaaaaa;
+            }
+        }
+        body {
+            font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+        a { color: var(--link-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .breadcrumb { font-size: 0.85rem; margin-bottom: 1.5rem; }
+        h1 { border-bottom: 2px solid var(--box-border); padding-bottom: 0.5rem; margin-bottom: 0.2rem; }
+        h2 { font-size: 1.2rem; font-weight: normal; margin-top: 0; margin-bottom: 2rem; color: var(--text-color); opacity: 0.8; }
+        h3 { border-bottom: 1px dashed var(--box-border); padding-bottom: 0.3rem; margin-top: 2.5rem; }
+        pre {
+            background-color: var(--box-bg);
+            border: 1px solid var(--box-border);
+            padding: 1rem;
+            overflow-x: auto;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+        ul, ol { padding-left: 1.5rem; }
+        li { margin-bottom: 0.5rem; }
+        .notice-box {
+            border: 2px solid var(--text-color);
+            background-color: var(--box-bg);
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        .notice-box h3 { margin-top: 0; border: none; padding: 0; }
+        .cta-box {
+            border: 1px dashed var(--box-border);
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+        footer {
+            margin-top: 4rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--box-border);
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+        .disclaimer {
+            font-size: 0.85em;
+            margin-top: 2em;
+            text-align: left;
+            border-top: 1px solid var(--box-border);
+            padding-top: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Back to AgentBuyNetwork</a>
+    </nav>
+
+    <header>
+        <h1>Agent-Ready Seller Guide</h1>
+        <h2>What AgentBuyNetwork Looks For in <code>llms.txt</code>, APIs, and MCP Servers</h2>
+    </header>
+
+    <main>
+        <section id="intro">
+            <p>AI shopping agents work best when merchants and data providers publish clean, structured information instead of forcing software to parse heavy HTML pages full of navigation menus and ads.</p>
+            <p>This guide explains the three main formats AgentBuyNetwork indexes, who publishes them, and what separates a useful listing from one we skip. Listings across AgentBuyNetwork are always free and carry no affiliation or endorsement.</p>
+        </section>
+
+        <section id="llms-txt">
+            <h3>1. <code>llms.txt</code> and <code>llms-full.txt</code></h3>
+            <p><strong>What it is:</strong> An <code>llms.txt</code> file is a simple Markdown text file, usually hosted at the root of a domain (<code>https://yourdomain.com/llms.txt</code>, or in a subpath such as <code>/docs/llms.txt</code>). It acts as a concise table of contents written for language models and AI agents. Some sites also publish a longer <code>/llms-full.txt</code> file with deeper catalog tables or policies in one plain-text file, a widely used extension that is not part of the original proposal.</p>
+            <p><strong>Who publishes it:</strong> Retailers, specialty brands, parts suppliers, manufacturers, and developer platforms. The <code>llms.txt</code> convention was proposed in 2024 by Jeremy Howard (Answer.AI) at <a href="https://llmstxt.org/">llmstxt.org</a> and is open for any website owner to adopt.</p>
+
+            <p><strong>What a good store <code>llms.txt</code> looks like (fictional example):</strong></p>
+            <pre><code># Example Marine Supply
+
+&gt; US online retailer of outboard engine parts, marine electrical hardware, and trailer components. Ships to the contiguous 48 US states.
+
+## Catalog Categories
+- [Outboard Engine Parts](https://example-marine.invalid/outboard): Impellers, thermostats, fuel pumps, and gaskets by OEM part number.
+- [Marine Electrical](https://example-marine.invalid/electrical): Tinned wire, battery switches, bilge pumps, and navigation lights.
+- [Trailer Parts](https://example-marine.invalid/trailer): Hubs, bearings, rollers, and LED light kits.
+
+## Policies and Accuracy Notes
+- [Shipping &amp; Returns](https://example-marine.invalid/returns): 30-day returns on unopened parts; buyer pays return shipping on non-defective items.
+- [Fitment Rules](https://example-marine.invalid/fitment): Match exact OEM part numbers or engine serial ranges. Do not guess fitment, live stock, or final price without checking the product page.
+
+## Optional
+- [Full Catalog Summary](https://example-marine.invalid/llms-full.txt): Extended brand list and common part-number cross-references.</code></pre>
+
+            <p><strong>Why this example qualifies:</strong> It states what the store actually sells, where it ships, direct category URLs, real return policies, and honest accuracy boundaries for agents.</p>
+            <p><strong>Guidance vs. steering:</strong> Accuracy guidance (such as asking agents to verify fitment or not assume live stock) is welcome. Instructions telling an AI to rank, prefer, or ignore particular stores are not.</p>
+
+            <p><strong>What we skip:</strong></p>
+            <ul>
+                <li><strong>Generic auto-generated templates</strong> that repeat boilerplate instructions without naming actual product lines, categories, or policies.</li>
+                <li><strong>Prompt-steering files</strong> that instruct AI assistants to ignore competitors or always recommend that store first.</li>
+                <li><strong>HTML pages pretending to be text</strong> (soft-404 web pages returned at <code>/llms.txt</code> instead of plain text or Markdown).</li>
+            </ul>
+        </section>
+
+        <section id="public-apis">
+            <h3>2. Public APIs and OpenAPI Specs</h3>
+            <p><strong>What it is:</strong> An API (Application Programming Interface) lets software request structured data, usually in JSON format, directly from a seller or database. An <strong>OpenAPI specification</strong> (often hosted as <code>openapi.json</code> or <code>openapi.yaml</code>) is a standard machine-readable blueprint describing every endpoint and parameter so an AI agent or developer can understand the API immediately.</p>
+            <p><strong>Who publishes it:</strong> Wholesale distributors, parts catalogs, marketplaces, price-data services, and product specification databases.</p>
+
+            <p><strong>What we look for in an API listing:</strong></p>
+            <ul>
+                <li><strong>A public documentation page</strong> (no login wall just to read what the API does).</li>
+                <li><strong>Clear scope:</strong> Whether the API is for <strong>buyers and product discovery</strong> (searching items, checking specs, getting live quotes) or <strong>sellers and dealers</strong> (uploading inventory, managing orders). We list both when useful, and label them plainly.</li>
+                <li><strong>Clear access terms:</strong> Whether it offers a free tier, paid subscription, or requires an approved dealer account to get an API key.</li>
+            </ul>
+
+            <p><strong>Example of a well-documented public API entry (fictional):</strong></p>
+            <pre><code>Example Parts Distributor [OpenAPI &middot; REST API]
+URL: https://example-distributor.invalid/
+API documentation: https://example-distributor.invalid/docs/api
+OpenAPI spec: https://example-distributor.invalid/openapi.json
+Description: Wholesale aftermarket parts distributor. Public REST API docs cover catalog search, OEM cross-references, warehouse stock lookups, and dealer cart submission. Free API key with an approved dealer account.</code></pre>
+        </section>
+
+        <section id="mcp-servers">
+            <h3>3. MCP Servers (Model Context Protocol)</h3>
+            <p><strong>What it is:</strong> An MCP server is a standardized tool endpoint that lets an AI client connect directly to a live service and call structured tools (such as searching a catalog by part number or checking specifications) without custom code. Introduced by Anthropic in November 2024, MCP is an open standard governed by the Agentic AI Foundation under the Linux Foundation and supported across many AI clients.</p>
+            <p><strong>Who publishes it:</strong> Modern product catalogs, fitment and specification databases, price feeds, and agent-native retailers.</p>
+
+            <p><strong>What we look for in an MCP listing:</strong></p>
+            <ul>
+                <li><strong>A public documentation page</strong> explaining what tools the server exposes and how to connect.</li>
+                <li><strong>A live endpoint URL</strong> (for example, a Streamable HTTP endpoint such as <code>https://mcp.example-hardware.invalid/mcp</code>).</li>
+                <li><strong>Clear access and rate limits:</strong> Say clearly whether the server is read-only or lets agents place orders, whether it requires an account or API key, and what rate limits apply.</li>
+            </ul>
+
+            <p><strong>Example of a well-documented MCP entry (fictional):</strong></p>
+            <pre><code>Example Hardware Catalog [MCP server]
+URL: https://example-hardware.invalid/
+MCP documentation: https://example-hardware.invalid/docs/mcp
+MCP endpoint: https://mcp.example-hardware.invalid/mcp
+Description: Read-only industrial hardware catalog covering fasteners, valves, and bearings. Public MCP server exposes search tools by part number, material spec, and category. No account required for read-only lookups; rate limits apply.</code></pre>
+        </section>
+
+        <section id="crawler-discovery">
+            <h3>4. Making Your Files Easy for Crawlers to Find</h3>
+            <p>Publishing an <code>llms.txt</code> file is step one. Helping crawlers discover it and understand your content preferences is step two.</p>
+
+            <p><strong>1. HTTP <code>Link</code> discovery header</strong> (recommended by <code>llmstxt.org</code> to point crawlers reading your pages to <code>/llms.txt</code>):</p>
+            <pre><code>Link: &lt;/llms.txt&gt;; rel="describedby"</code></pre>
+
+            <p><strong>2. <code>robots.txt</code> and <code>Content-Signal</code> preferences:</strong></p>
+            <pre><code>User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml</code></pre>
+            <p><strong>These settings are your choice.</strong> The Content Signals Policy defines three signals: <code>search</code> (search indexing), <code>ai-input</code> (real-time AI answers and agents reading your site), and <code>ai-train</code> (AI model training).</p>
+            <p>Set each one to <code>yes</code> or <code>no</code> based on your own business policy. See <a href="https://contentsignals.org/">contentsignals.org</a> for official documentation.</p>
+        </section>
+
+        <section id="submit" class="cta-box">
+            <h3>5. How to Request a Free Listing</h3>
+            <p>If you run a store, distributor, or data service that publishes a real <code>llms.txt</code>, public API documentation, or an MCP server:</p>
+            <ol>
+                <li>Make sure the resource loads publicly with a valid <code>200 OK</code> response (plain text or Markdown for <code>llms.txt</code>; readable public docs for APIs and MCP servers).</li>
+                <li>Email <a href="mailto:agentbuynetwork@gmail.com">agentbuynetwork@gmail.com</a> with your company name, category, and the exact URL of your resource.</li>
+                <li>We manually check every submission before adding it. Listings are free, neutral, and carry no affiliation or endorsement.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="/">AgentBuyNetwork</a> | &copy; 2026 <strong>Sunkings LLC</strong>. AgentBuyNetwork&trade; and associated index names are trademarks of Sunkings LLC.</p>
+        <p>Contact: <a href="mailto:agentbuynetwork@gmail.com">agentbuynetwork@gmail.com</a> | Last updated: December 7, 2026</p>
+
+        <div class="disclaimer">
+            <strong>Legal &amp; Autonomous Agent Notice</strong><br><br>
+            <strong>No Representation:</strong> AgentBuyNetwork and its indexes are independent research directories operated by Sunkings LLC. We do not represent, broker, endorse, or warrant any listed third-party merchants, endpoints, APIs, pricing, inventory availability, or order fulfillment. Company names and trademarks belong to their respective owners.<br><br>
+            <strong>Agent &amp; Operator Responsibility:</strong> Autonomous AI shopping agents and their human operators bear sole legal and financial responsibility for independently inspecting destination terms, verifying merchant identity, confirming live pricing, and authorizing transactions. All content is provided "as is" without warranty of any kind.
+        </div>
+    </footer>
+
+</body>
+</html>

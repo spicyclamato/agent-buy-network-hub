@@ -1,4 +1,5 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # AI crawlers (already allowed above; listed for clarity)
@@ -19,7 +20,5 @@ Allow: /
 
 User-agent: Amazonbot
 Allow: /
-
-Content-Signal: ai-train=yes, search=yes, agent=yes
 
 Sitemap: https://agentbuynetwork.com/sitemap.xml

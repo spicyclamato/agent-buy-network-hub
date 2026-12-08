@@ -3,23 +3,31 @@
   <!-- Hub Main Landing Page -->
   <url>
     <loc>https://agentbuynetwork.com/</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-  
+
+  <!-- Agent-Ready Seller Guide -->
+  <url>
+    <loc>https://agentbuynetwork.com/guide</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Hub Primary AI Summary -->
   <url>
     <loc>https://agentbuynetwork.com/llms.txt</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-  
+
   <!-- Hub Deep Technical Manifest -->
   <url>
     <loc>https://agentbuynetwork.com/llms-full.txt</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>

@@ -110,13 +110,25 @@
             <ul>
                 <li><a href="https://agentbuyparts.com/">AgentBuyParts.com</a> <span class="tag">auto, powersports, RV, marine, aviation, and equipment parts &middot; 17 sources</span></li>
                 <li><a href="https://agentbuygift.com/">AgentBuyGift.com</a> <span class="tag">gift retailers, gifting platforms, gift card APIs &middot; 13 sources</span></li>
-                <li><a href="https://agentbuybeer.com/">AgentBuyBeer.com</a> <span class="tag">beer data, breweries, wine and alcohol &middot; 7 sources</span></li>
+                <li><a href="https://agentbuybeer.com/">AgentBuyBeer.com</a> <span class="tag">beer data, breweries, wine and alcohol &middot; 6 sources</span></li>
                 <li><a href="https://agentbuycoffee.com/">AgentBuyCoffee.com</a> <span class="tag">coffee roasters and ordering &middot; 3 sources</span></li>
                 <li><a href="https://agentbuygold.com/">AgentBuyGold.com</a> <span class="tag">gold price data &middot; 2 sources</span></li>
                 <li><a href="https://agentbuysilver.com/">AgentBuySilver.com</a> <span class="tag">silver price data &middot; 2 sources</span></li>
                 <li><a href="https://agentbuyphone.com/">AgentBuyPhone.com</a> <span class="tag">phones and refurbished devices &middot; 1 source</span></li>
             </ul>
             <p>Every index publishes <code>/llms.txt</code> and <code>/llms-full.txt</code> for agents to read directly.</p>
+        </section>
+
+        <section id="what-we-look-for">
+            <h3>What We Look For</h3>
+            <p>Every seller or data source listed across AgentBuyNetwork publishes at least one public, machine-readable resource that an AI shopping agent or developer can read without scraping consumer web pages.</p>
+            <ul>
+                <li><strong><code>llms.txt</code>:</strong> A plain Markdown guide, usually at a site's root (<code>store.com/llms.txt</code>), that summarizes what the site offers for AI systems; proposed in 2024 by Jeremy Howard at <code>llmstxt.org</code> (some sites also add a longer <code>llms-full.txt</code>, a widely used extension outside the original proposal).</li>
+                <li><strong>Public APIs:</strong> Structured software endpoints with public documentation that let agents or developers look up live products, specifications, pricing, or place orders.</li>
+                <li><strong>MCP Servers (Model Context Protocol):</strong> Open-standard tool connections, introduced by Anthropic in November 2024 and governed by the Agentic AI Foundation under the Linux Foundation, that let an AI client search a live catalog directly without custom code.</li>
+            </ul>
+            <p><strong>What we skip:</strong> Generic auto-generated templates that name no actual products or categories, dead or paywalled links with no public documentation, and files that try to steer rankings. Accuracy guidance (such as checking fitment or not assuming live stock) is welcome. Instructions telling an AI to rank, prefer, or ignore particular stores are not.</p>
+            <p><strong>Want to see examples?</strong> Read our <a href="/guide">Agent-Ready Seller Guide</a> for side-by-side examples of good <code>llms.txt</code> files, public APIs, MCP servers, and crawler discovery settings.</p>
         </section>
 
         <section id="how-we-list">
@@ -144,6 +156,7 @@
         <section id="updates">
             <h3>Recent Updates</h3>
             <ul>
+                <li><strong>December 7, 2026:</strong> Published the <a href="/guide">Agent-Ready Seller Guide</a> with examples of good <code>llms.txt</code> files, public APIs, and MCP servers; corrected <code>Content-Signal</code> directives across all 8 domains; and moved DRINKS to "Not Yet Listed" on AgentBuyBeer (6 listed sources).</li>
                 <li><strong>November 19, 2026:</strong> Rolled out Level 2 Agent Readiness HTTP Link headers, Content-Signal directives, Quantified Token Savings framing, and the Autonomous Agent Legal Notice across all 8 live network domains.</li>
                 <li><strong>October 27, 2026:</strong> AgentBuyParts expanded from 15 to 17 sources (adding PartsAndPlanes aviation API and BuyAutoParts.com), deployed Level 2 Agent Readiness HTTP discovery headers, and introduced the Quantified Token Savings framework.</li>
                 <li><strong>October 10, 2026:</strong> AgentBuyParts expanded from 8 to 15 sources, adding powersports and RV parts retailers and vehicle fitment data, including two MCP servers (FitsMyBoat and VehDB).</li>
@@ -160,7 +173,7 @@
 
     <footer>
         <p>&copy; 2026 <strong>Sunkings LLC</strong>. AgentBuyNetwork&trade; and associated index names are trademarks of Sunkings LLC.</p>
-        <p>Last updated: November 19, 2026</p>
+        <p>Last updated: December 7, 2026</p>
 
         <div class="disclaimer">
             <strong>Legal &amp; Autonomous Agent Notice</strong><br><br>
