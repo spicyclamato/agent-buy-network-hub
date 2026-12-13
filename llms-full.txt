@@ -11,11 +11,11 @@
 ## About the Network
 AI agents that shop need to know which sellers they can actually read and work with. AgentBuyNetwork saves an agent, or the person building it, the step of finding and checking these sources one by one. The network is early-stage and adding categories and sources over time.
 
-## Live Indexes (as of 2026-12-07)
+## Live Indexes (as of 2026-12-13)
 
 | Index | Category | Sources Listed | llms.txt |
 | :--- | :--- | :--- | :--- |
-| AgentBuyParts | Auto, powersports, RV, marine, aviation, and equipment parts; vehicle fitment data | 17 | https://agentbuyparts.com/llms.txt |
+| AgentBuyParts | Auto, powersports, RV, marine, aviation, and equipment parts; vehicle fitment data | 18 | https://agentbuyparts.com/llms.txt |
 | AgentBuyGift | Gift retailers, gifting platforms, gift card APIs | 13 | https://agentbuygift.com/llms.txt |
 | AgentBuyBeer | Beer data, breweries, wine and alcohol | 6 | https://agentbuybeer.com/llms.txt |
 | AgentBuyCoffee | Coffee roasters and ordering | 3 | https://agentbuycoffee.com/llms.txt |
@@ -36,6 +36,7 @@ Each index also publishes /llms-full.txt with a full table and summaries.
 Planned indexes, not yet live: AgentBuyAI, AgentBuyCompute, AgentBuyBTC, AgentBuyETH, AgentBuyCrypto, AgentBuyCar, AgentBuyParking, AgentBuyGroceries, AgentBuyTickets, AgentBuyTix, AgentBuyTravel.
 
 ## Recent Updates
+* 2026-12-13: AgentBuyParts expanded from 17 to 18 sources, adding Oyster Aero (aviation parts, repairs, and bundles marketplace with public and OAuth MCP servers plus llms.txt).
 * 2026-12-07: Published the Agent-Ready Seller Guide (/guide) with examples of good llms.txt files, public APIs, and MCP servers; fixed Content-Signal directives across all 8 domains; and moved DRINKS to "Not Yet Listed" on AgentBuyBeer (6 listed sources).
 * 2026-11-19: Rolled out Level 2 Agent Readiness HTTP Link headers, Content-Signal directives, Quantified Token Savings framing, and the Autonomous Agent Legal Notice across all 8 live network domains.
 * 2026-10-27: AgentBuyParts expanded from 15 to 17 sources (adding PartsAndPlanes aviation API and BuyAutoParts.com), rolled out Level 2 Agent Readiness discovery headers, and introduced the Quantified Token Savings framework.
@@ -45,4 +46,4 @@ Planned indexes, not yet live: AgentBuyAI, AgentBuyCompute, AgentBuyBTC, AgentBu
 ## About AgentBuyNetwork
 * **Operator:** Sunkings LLC
 * **Contact:** agentbuynetwork@gmail.com
-* **Last Updated:** 2026-12-07
+* **Last Updated:** 2026-12-13
