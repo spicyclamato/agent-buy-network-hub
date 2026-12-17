@@ -16,6 +16,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Firsthand Audit Findings -->
+  <url>
+    <loc>https://agentbuynetwork.com/findings</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Hub Primary AI Summary -->
   <url>
     <loc>https://agentbuynetwork.com/llms.txt</loc>

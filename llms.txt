@@ -12,7 +12,7 @@ Each index below has its own llms.txt and llms-full.txt. A source is listed only
 
 ## Live Indexes
 
-- [AgentBuyParts](https://agentbuyparts.com/llms.txt): Auto, powersports, RV, marine, aviation, industrial, and equipment parts, plus vehicle fitment data (including three MCP servers); 23 sources.
+- [AgentBuyParts](https://agentbuyparts.com/llms.txt): Auto, powersports, RV, marine, aviation, industrial, and equipment parts, plus vehicle fitment data (including three MCP servers); 22 sources.
 - [AgentBuyGift](https://agentbuygift.com/llms.txt): Gift retailers, gifting platforms, and gift card APIs; 16 sources.
 - [AgentBuyGold](https://agentbuygold.com/llms.txt): Gold dealers, price data APIs, coin APIs, and MCP servers; 11 sources.
 - [AgentBuySilver](https://agentbuysilver.com/llms.txt): Silver dealers, price data APIs, coin APIs, and MCP servers; 11 sources.
@@ -24,6 +24,7 @@ Each index below has its own llms.txt and llms-full.txt. A source is listed only
 
 - [Full network index](https://agentbuynetwork.com/llms-full.txt): Listing standards, planned indexes, and recent updates.
 - [Agent-Ready Seller Guide](https://agentbuynetwork.com/guide): Plain-English explanation and examples of good llms.txt files, public APIs, MCP servers, and crawler discovery settings.
+- [December 2026 Audit Findings](https://agentbuynetwork.com/findings): Firsthand audit of 100 unique stores and data providers across 7 categories, including llms.txt adoption, Shopify templates, robots.txt AI policies, and Cloudflare server-side crawler logs.
 
 ## Optional
 

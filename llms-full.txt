@@ -15,7 +15,7 @@ AI agents that shop need to know which sellers they can actually read and work w
 
 | Index | Category | Sources Listed | llms.txt |
 | :--- | :--- | :--- | :--- |
-| AgentBuyParts | Auto, powersports, RV, marine, aviation, industrial, and equipment parts; vehicle fitment data | 23 | https://agentbuyparts.com/llms.txt |
+| AgentBuyParts | Auto, powersports, RV, marine, aviation, industrial, and equipment parts; vehicle fitment data | 22 | https://agentbuyparts.com/llms.txt |
 | AgentBuyGift | Gift retailers, gifting platforms, gift card APIs | 16 | https://agentbuygift.com/llms.txt |
 | AgentBuyGold | Gold dealers, price APIs, coin APIs, MCP servers | 11 | https://agentbuygold.com/llms.txt |
 | AgentBuySilver | Silver dealers, price APIs, coin APIs, MCP servers | 11 | https://agentbuysilver.com/llms.txt |
@@ -31,12 +31,13 @@ Each index also publishes /llms-full.txt with a full table and summaries.
 * Listings are free. There is no affiliation, partnership, or paid relationship with any company listed.
 * Each index shows its last-checked date and a "Not Yet Listed" section for well-known sellers without public machine-readable resources.
 * See the Agent-Ready Seller Guide at https://agentbuynetwork.com/guide for examples of good llms.txt files, public APIs, MCP servers, and crawler discovery settings.
+* See the December 2026 Audit Findings at https://agentbuynetwork.com/findings for firsthand data from checking 100 unique stores and data providers across 7 categories.
 
 ## In Development
 Planned indexes, not yet live: AgentBuyAI, AgentBuyCompute, AgentBuyBTC, AgentBuyETH, AgentBuyCrypto, AgentBuyCar, AgentBuyParking, AgentBuyGroceries, AgentBuyTickets, AgentBuyTix, AgentBuyTravel.
 
 ## Recent Updates
-* 2026-12-17: Expanded the network from 45 to 84 live-checked sources across all 7 indexes: Gold (2 to 11), Silver (2 to 11), Phone (1 to 10), Parts (18 to 23, moving RV Part Shop to Not Yet Listed after switching to Shopify's standard template), Gift (13 to 16), Coffee (3 to 7, plus a new Not Yet Listed section), and refreshed last-checked dates across all 7 spokes.
+* 2026-12-17: Published the December 2026 Audit Findings (/findings, 100 unique stores checked) and expanded the network from 45 to 83 live-checked listings across all 7 indexes: Gold (2 to 11), Silver (2 to 11), Phone (1 to 10), Parts (18 to 22, moving RV Part Shop and PartsAndPlanes to Not Yet Listed), Gift (13 to 16), Coffee (3 to 7, plus a new Not Yet Listed section), and refreshed last-checked dates across all 7 spokes.
 * 2026-12-13: AgentBuyParts expanded from 17 to 18 sources, adding Oyster Aero (aviation parts, repairs, and bundles marketplace with public and OAuth MCP servers plus llms.txt).
 * 2026-12-07: Published the Agent-Ready Seller Guide (/guide) with examples of good llms.txt files, public APIs, and MCP servers; fixed Content-Signal directives across all 8 domains; and moved DRINKS to "Not Yet Listed" on AgentBuyBeer (6 listed sources).
 * 2026-11-19: Rolled out Level 2 Agent Readiness HTTP Link headers, Content-Signal directives, Quantified Token Savings framing, and the Autonomous Agent Legal Notice across all 8 live network domains.

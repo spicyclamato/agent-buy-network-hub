@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Firsthand audit of 100 online stores and data providers across 7 shopping categories on December 17, 2026: custom llms.txt adoption, Shopify auto-templates, robots.txt AI policies, and Cloudflare server-side crawler logs.">
+    <title>AgentBuyNetwork | State of Agent-Ready Commerce: December 2026 Audit</title>
+    <link rel="canonical" href="https://agentbuynetwork.com/findings">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "State of Agent-Ready Commerce: December 2026 Audit",
+      "url": "https://agentbuynetwork.com/findings",
+      "description": "Firsthand audit of 100 unique stores and product data providers across 7 shopping categories checked live on December 17, 2026, paired with Cloudflare server-side AI crawler measurements.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "name": "AgentBuyNetwork",
+        "legalName": "Sunkings LLC",
+        "email": "agentbuynetwork@gmail.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AgentBuyNetwork",
+        "legalName": "Sunkings LLC",
+        "email": "agentbuynetwork@gmail.com"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "AgentBuyNetwork",
+        "url": "https://agentbuynetwork.com"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg-color: #ffffff;
+            --text-color: #222222;
+            --link-color: #0056b3;
+            --box-border: #cccccc;
+            --box-bg: #f4f4f4;
+            --label-color: #888888;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #121212;
+                --text-color: #e0e0e0;
+                --link-color: #66b3ff;
+                --box-border: #444444;
+                --box-bg: #1e1e1e;
+                --label-color: #aaaaaa;
+            }
+        }
+        body {
+            font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+        a { color: var(--link-color); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .breadcrumb { font-size: 0.85rem; margin-bottom: 1.5rem; }
+        h1 { border-bottom: 2px solid var(--box-border); padding-bottom: 0.5rem; margin-bottom: 0.2rem; }
+        h2 { font-size: 1.2rem; font-weight: normal; margin-top: 0; margin-bottom: 2rem; color: var(--text-color); opacity: 0.8; }
+        h3 { border-bottom: 1px dashed var(--box-border); padding-bottom: 0.3rem; margin-top: 2.5rem; }
+        ul, ol { padding-left: 1.5rem; }
+        li { margin-bottom: 0.6rem; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        th, td {
+            border: 1px solid var(--box-border);
+            padding: 0.5rem 0.75rem;
+            text-align: left;
+        }
+        th { background-color: var(--box-bg); }
+        .num { text-align: right; white-space: nowrap; }
+        .notice-box {
+            border: 2px solid var(--text-color);
+            background-color: var(--box-bg);
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        .notice-box h3 { margin-top: 0; border: none; padding: 0; }
+        .cta-box {
+            border: 1px dashed var(--box-border);
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+        footer {
+            margin-top: 4rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--box-border);
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+        .disclaimer {
+            font-size: 0.85em;
+            margin-top: 2em;
+            text-align: left;
+            border-top: 1px solid var(--box-border);
+            padding-top: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">&larr; Back to AgentBuyNetwork</a> | <a href="/guide">Agent-Ready Seller Guide</a>
+    </nav>
+
+    <header>
+        <h1>State of Agent-Ready Commerce: December 2026 Audit</h1>
+        <h2>What We Found Checking 100 Stores and Data Providers Across 7 Shopping Categories</h2>
+    </header>
+
+    <main>
+        <section id="methodology">
+            <p>On December 17, 2026, we ran live HTTP and content checks across <strong>100 unique online stores, wholesale distributors, and product data providers</strong> spanning our 7 active shopping categories: parts, gifts, gold, silver, phones, coffee, and beer/wine.</p>
+            <p>This is a hand-curated sample of well-known retailers and active candidate sources, not a random sample of the entire web. Every URL, HTTP status code, <code>llms.txt</code> body, and root <code>robots.txt</code> file was fetched directly on December 17, 2026, and recorded with its check date.</p>
+        </section>
+
+        <section id="headline-numbers" class="notice-box">
+            <h3>Headline Numbers (Checked December 17, 2026)</h3>
+            <ul>
+                <li><strong>100 unique companies audited:</strong> <strong>72</strong> qualified for listing across our 7 indexes (<strong>83 total spoke listings</strong>, because 11 precious metals companies cover both gold and silver). <strong>28</strong> were not listed.</li>
+                <li><strong>Format mix among the 72 listed companies</strong> (some publish more than one): <strong>39</strong> publish public API or integration documentation, <strong>37</strong> publish a custom <code>llms.txt</code> file (<strong>1</strong> also publishes <code>llms-full.txt</code>, and <strong>1</strong> publishes <code>agents.md</code>), <strong>9</strong> expose a live MCP server, and <strong>3</strong> publish an OpenAPI specification.</li>
+            </ul>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Outcome (100 Unique Companies Audited)</th>
+                        <th class="num">Count</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Listed across AgentBuyNetwork (83 spoke listings across 7 indexes)</td>
+                        <td class="num"><strong>72</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: no reachable public <code>llms.txt</code> or buying API</td>
+                        <td class="num">15</td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: Shopify standard auto-generated <code>Agent Instructions</code> template</td>
+                        <td class="num">6</td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: HTML web page (<code>200 OK</code> soft-404) served at <code>/llms.txt</code></td>
+                        <td class="num">2</td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: working commercial roastery tools (out of scope for consumer coffee)</td>
+                        <td class="num">2</td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: documentation page behind a bot challenge (<code>403</code>)</td>
+                        <td class="num">2</td>
+                    </tr>
+                    <tr>
+                        <td>Not listed: temporarily offline (<code>503 Deployment Paused</code> on check day)</td>
+                        <td class="num">1</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total unique companies audited</strong></td>
+                        <td class="num"><strong>100</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="finding-1">
+            <h3>1. Seven Well-Known Stores and Marketplaces Now Publish Custom <code>llms.txt</code> Files</h3>
+            <p>Seven well-known stores and marketplaces now publish custom <code>llms.txt</code> files that were not in our earlier lists (when first reviewed between March and October 2026):</p>
+            <ul>
+                <li><strong>AutoZone</strong> (<a href="https://www.autozone.com/llms.txt">autozone.com/llms.txt</a>, 6.1 KB): curated policies, store programs, and DIY resources, with a note to fetch live product pages for pricing and inventory.</li>
+                <li><strong>West Marine</strong> (<a href="https://www.westmarine.com/llms.txt">westmarine.com/llms.txt</a>, 11.1 KB): product selection links, shipping, returns, warranties, and store services.</li>
+                <li><strong>SD Bullion</strong> (<a href="https://sdbullion.com/llms.txt">sdbullion.com/llms.txt</a>, 9.6 KB): precious metals catalog and policy overview.</li>
+                <li><strong>Swappa</strong> (<a href="https://swappa.com/llms.txt">swappa.com/llms.txt</a>, 5.5 KB): used and refurbished electronics marketplace categories and policies.</li>
+                <li><strong>1-800-Flowers</strong> (<a href="https://www.1800flowers.com/llms.txt">1800flowers.com/llms.txt</a>, 7.0 KB): floral and gift collections and delivery options.</li>
+                <li><strong>Uncommon Goods</strong> (<a href="https://www.uncommongoods.com/llms.txt">uncommongoods.com/llms.txt</a>, 12.3 KB, plus <a href="https://www.uncommongoods.com/llms-full.txt">llms-full.txt</a>, 9.2 KB): independent-maker gift catalog and full reference file.</li>
+                <li><strong>Etsy</strong> (<a href="https://www.etsy.com/llms.txt">etsy.com/llms.txt</a>, 26.7 KB): canonical reference for AI assistants, with explicit terms allowing AI to browse and cite public pages only (other uses fall under Etsy's Terms of Use; its public API is seller-only).</li>
+            </ul>
+        </section>
+
+        <section id="finding-2">
+            <h3>2. Shopify's Auto-Generated <code>llms.txt</code> Template Is Showing Up in Place of Custom Files</h3>
+            <p>We tested <strong>61 unique stores directly at <code>/llms.txt</code></strong> on December 17, 2026:</p>
+            <ul>
+                <li><strong>36</strong> returned a custom, store-specific <code>llms.txt</code> file, plus <strong>1</strong> rate-limited on automated fetch (<strong>Tradelco</strong>, which loads in a browser and remains listed).</li>
+                <li><strong>6</strong> served the same roughly 5.8 KB auto-generated Shopify template titled <code># Agent Instructions</code>, pointing to Shopify's Shop skill (<code>shop.com/SKILL.md</code>), UCP, and browser-based WebMCP tools without naming any store-specific products or categories.</li>
+                <li><strong>2</strong> returned full HTML web pages (<code>200 OK</code> soft-404s) at <code>/llms.txt</code> instead of plain text or Markdown.</li>
+                <li><strong>16</strong> returned HTTP errors, empty files, or DNS failures.</li>
+            </ul>
+            <p>One of the 6 Shopify-template stores (<strong>RV Part Shop</strong>) previously published a custom <code>llms.txt</code> file that had been listed on AgentBuyParts. By December 17, 2026, Shopify's standard template was showing up in its place, so we moved RV Part Shop to "Not Yet Listed" until a custom file returns. Simple status-code checks are not enough when indexing <code>llms.txt</code> files; you have to inspect the actual body.</p>
+        </section>
+
+        <section id="finding-3">
+            <h3>3. 89% of Audited Sites Allow All Five Major AI Crawlers in <code>robots.txt</code></h3>
+            <p>We checked the root <code>/robots.txt</code> file for all 100 audited companies against five major AI crawlers (<code>GPTBot</code>, <code>OAI-SearchBot</code>, <code>ClaudeBot</code>, <code>PerplexityBot</code>, and <code>Google-Extended</code>):</p>
+            <ul>
+                <li><strong>89 of 100</strong> allowed all five crawlers.</li>
+                <li><strong>4 of 100</strong> selectively blocked specific bots (<code>ClaudeBot</code> was blocked on 4 sites; <code>GPTBot</code> and <code>Google-Extended</code> were blocked on 2 sites each; none of the 100 blocked all five).</li>
+                <li><strong>7 of 100</strong> returned no readable <code>robots.txt</code> (<code>404</code>, timeout, or rate limit).</li>
+            </ul>
+        </section>
+
+        <section id="finding-4">
+            <h3>4. What Real Server-Side Crawler Logs Look Like (and the Spoofed Bot Problem)</h3>
+            <p>Because AI crawlers do not execute client-side JavaScript analytics, we measure crawler activity directly through Cloudflare server-side logs across our 8 live domains. Three dated observations stood out:</p>
+            <ol>
+                <li><strong>October 27 update window on <code>agentbuyparts.com</code> (October 18 to 26 vs. October 28 to November 16, 2026):</strong> Daily valid (<code>200</code>/<code>304</code>) <code>/llms.txt</code> reads <strong>rose 173%</strong> after we added HTTP <code>Link: &lt;/llms.txt&gt;; rel="describedby"</code> headers and <code>Content-Signal</code> directives (from <code>1.67/day</code> to <code>4.55/day</code>), and <code>GPTBot</code> manifest reads rose <strong>9x</strong> (<code>0.22/day</code> to <code>2.00/day</code>). In that same window, however, <code>/llms-full.txt</code> reads <strong>fell 27%</strong> (<code>3.78/day</code> to <code>2.75/day</code>) and <code>ClaudeBot</code> valid fetches on <code>agentbuyparts.com</code> dropped from <strong>40 to 0</strong>, all from small sample numbers.</li>
+                <li><strong>7-day crawler snapshot ending December 15, 2026 (all 8 live sites):</strong> All 8 sites recorded <strong>234 valid (<code>200</code>/<code>304</code>) manifest reads</strong> (<code>145</code> <code>/llms.txt</code> and <code>89</code> <code>/llms-full.txt</code>, about 33 per day). Valid crawler traffic came mainly from bulk indexers (<code>GPTBot</code> 172 valid requests including 92 manifest reads, <code>OAI-SearchBot</code> 168, <code>ClaudeBot</code> 71, <code>Applebot</code> 27, <code>Amazonbot</code> 10, and <code>PerplexityBot</code> 6), rather than live buyer sessions.</li>
+                <li><strong>7-day blocked-request audit ending December 17, 2026 (all 8 live sites):</strong> Cloudflare blocked <strong>1,517 requests (<code>403</code>)</strong> claiming AI or search crawler names (<code>Claude-User</code> 1,386, <code>Googlebot</code> 74, <code>ChatGPT-User</code> 38, plus 19 others). Every one of those 1,517 requests was probing for secret files (<code>/.env</code>, <code>/.git</code>, <code>/credentials.json</code>, <code>/.aws/credentials</code>, or <code>/actuator</code>), and <strong>zero real pages or manifests were blocked</strong>. Site owners who count raw user-agent hits without filtering out <code>403</code> and <code>404</code> probes can easily misread security scans as AI traffic.</li>
+            </ol>
+        </section>
+
+        <section id="dataset" class="cta-box">
+            <h3>Full 100-Company Audit Dataset (CSV + JSON, Checked December 17, 2026)</h3>
+            <p>All headline findings on this page are free to read and cite. If you are building an AI shopping agent, benchmark, or commerce research report and want the full structured table, the complete 100-company dataset is available in CSV and JSON format (<strong>$29</strong>, one-time download).</p>
+            <p><strong>What is included for all 100 companies:</strong> exact primary and secondary endpoint URLs, live HTTP status codes, custom vs. Shopify auto-template vs. soft-404 classification, structured protocol flags (<code>llms.txt</code>, <code>llms-full.txt</code>, public API, OpenAPI, MCP, <code>agents.md</code>), root <code>robots.txt</code> AI-crawler policy across 5 major bots, exclusion reasons for all 28 unlisted companies, and check dates.</p>
+            <p><strong>How to request it:</strong> Email <a href="mailto:agentbuynetwork@gmail.com">agentbuynetwork@gmail.com</a> with "December 2026 Dataset" in the subject line and we will send an invoice link and the CSV + JSON bundle.</p>
+            <p><small><em>Use and cite freely; please don't resell the raw file. Independent research data published by Sunkings LLC. Listings across AgentBuyNetwork are always free and never depend on purchasing a dataset.</em></small></p>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="/">AgentBuyNetwork</a> | &copy; 2026 <strong>Sunkings LLC</strong>. AgentBuyNetwork&trade; and associated index names are trademarks of Sunkings LLC.</p>
+        <p>Contact: <a href="mailto:agentbuynetwork@gmail.com">agentbuynetwork@gmail.com</a> | Last updated: December 17, 2026</p>
+
+        <div class="disclaimer">
+            <strong>Legal &amp; Autonomous Agent Notice</strong><br><br>
+            <strong>No Representation:</strong> AgentBuyNetwork and its indexes are independent research directories operated by Sunkings LLC. We do not represent, broker, endorse, or warrant any listed third-party merchants, endpoints, APIs, pricing, inventory availability, or order fulfillment. Company names and trademarks belong to their respective owners.<br><br>
+            <strong>Agent &amp; Operator Responsibility:</strong> Autonomous AI shopping agents and their human operators bear sole legal and financial responsibility for independently inspecting destination terms, verifying merchant identity, confirming live pricing, and authorizing transactions. All content is provided "as is" without warranty of any kind.
+        </div>
+    </footer>
+
+</body>
+</html>
