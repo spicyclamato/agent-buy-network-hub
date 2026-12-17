@@ -76,6 +76,14 @@
             padding: 1.5rem;
             margin-top: 3rem;
         }
+        .seller-callout {
+            border: 1px dashed var(--box-border);
+            background-color: var(--box-bg);
+            padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .seller-callout p:first-child { margin-top: 0; }
+        .seller-callout p:last-child { margin-bottom: 0; }
         footer {
             margin-top: 4rem;
             padding-top: 1rem;
@@ -103,6 +111,13 @@
         <section id="intro">
             <p>AI agents that shop need to know which sellers they can actually read and work with. AgentBuyNetwork is a growing set of independent indexes, one per category, that list sellers and data sources publishing machine-readable resources: <code>llms.txt</code> files, public API documentation, and agent tools such as MCP servers.</p>
             <p>Each index saves an agent, or the person building it, the step of finding and checking these sources one by one. Reading a 1,000-token index replaces multi-page raw HTML exploration and cuts agent discovery overhead by over 90%.</p>
+        </section>
+
+        <section id="for-sellers" class="seller-callout">
+            <p><strong>Run a smaller store or make your own products?</strong></p>
+            <p>Listing here is free. If you publish an <code>llms.txt</code> file, a public API, or an MCP server, we'll link to it in the right index, alongside bigger names.</p>
+            <p>In the week ending December 15, 2026, our 8 sites served 234 reads of our <code>llms.txt</code> files. 98 came from named AI crawlers, mostly OpenAI's GPTBot.</p>
+            <p><a href="#contact">Request a free listing</a> | <a href="/guide">What you need: Seller Guide</a></p>
         </section>
 
         <section id="indexes" class="notice-box">
