@@ -7,6 +7,7 @@ Entries cover public site changes, index updates, accessibility improvements, an
 ---
 
 ## 2026-12-20
+- **Added canonical URL tags, Open Graph and X social preview cards, and matching browser tab icons (`favicon.svg`, `favicon.ico`, `social-card.png`) across all 8 live domains.**
 - **Enabled `www.` to root domain `301` redirects across all 8 live domains:** Any request to `https://www.agentbuy*.com/` or subpaths (including `/llms.txt` and `/findings`) now permanently redirects to the canonical root domain.
 
 ## 2026-12-19
