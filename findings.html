@@ -44,7 +44,8 @@
             --link-color: #0056b3;
             --box-border: #cccccc;
             --box-bg: #f4f4f4;
-            --label-color: #888888;
+            --label-color: #595959;
+            --muted-text: #555555;
         }
         @media (prefers-color-scheme: dark) {
             :root {
@@ -54,6 +55,7 @@
                 --box-border: #444444;
                 --box-bg: #1e1e1e;
                 --label-color: #aaaaaa;
+            --muted-text: #b5b5b5;
             }
         }
         body {
@@ -65,8 +67,11 @@
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
-        a { color: var(--link-color); text-decoration: none; }
+        a { color: var(--link-color); text-decoration: underline; text-underline-offset: 2px; }
         a:hover { text-decoration: underline; }
+        a:focus-visible, pre:focus-visible { outline: 2px solid var(--link-color); outline-offset: 2px; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: var(--bg-color); color: var(--link-color); padding: 0.5rem 0.75rem; border: 2px solid var(--link-color); z-index: 100; }
+        .skip-link:focus { left: 0.5rem; top: 0.5rem; }
         .breadcrumb { font-size: 0.85rem; margin-bottom: 1.5rem; }
         h1 { border-bottom: 2px solid var(--box-border); padding-bottom: 0.5rem; margin-bottom: 0.2rem; }
         h2 { font-size: 1.2rem; font-weight: normal; margin-top: 0; margin-bottom: 2rem; color: var(--text-color); opacity: 0.8; }
@@ -103,7 +108,7 @@
             padding-top: 1rem;
             border-top: 1px solid var(--box-border);
             font-size: 0.85rem;
-            opacity: 0.7;
+            color: var(--muted-text);
         }
         .disclaimer {
             font-size: 0.85em;
@@ -115,6 +120,7 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/">&larr; Back to AgentBuyNetwork</a> | <a href="/guide">Agent-Ready Seller Guide</a>
@@ -125,7 +131,7 @@
         <h2>What We Found Checking 100 Stores and Data Providers Across 7 Shopping Categories</h2>
     </header>
 
-    <main>
+    <main id="main-content">
         <section id="methodology">
             <p>On December 17, 2026, we ran live HTTP and content checks across <strong>100 unique online stores, wholesale distributors, and product data providers</strong> spanning our 7 active shopping categories: parts, gifts, gold, silver, phones, coffee, and beer/wine.</p>
             <p>This is a hand-curated sample of well-known retailers and active candidate sources, not a random sample of the entire web. Every URL, HTTP status code, <code>llms.txt</code> body, and root <code>robots.txt</code> file was fetched directly on December 17, 2026, and recorded with its check date.</p>
@@ -246,7 +252,8 @@
             <strong>No Representation:</strong> AgentBuyNetwork and its indexes are independent research directories operated by Sunkings LLC. We do not represent, broker, endorse, or warrant any listed third-party merchants, endpoints, APIs, pricing, inventory availability, or order fulfillment. Company names and trademarks belong to their respective owners.<br><br>
             <strong>Third-Party Commercial Ties:</strong> Listed third parties may use affiliate links, earn commissions, or own, work for, or partner with sellers they reference. AgentBuyNetwork does not track, verify, or take part in these relationships and earns nothing from any listing.<br><br>
             <strong>Agent &amp; Operator Responsibility:</strong> Autonomous AI shopping agents and their human operators bear sole legal and financial responsibility for independently inspecting destination terms, verifying merchant identity, confirming live pricing, and authorizing transactions. All content is provided "as is" without warranty of any kind.<br><br>
-            <strong>Privacy &amp; Cookies:</strong> This site sets no advertising or tracking cookies. Hosting, security filtering (which may use strictly necessary security cookies), and cookieless analytics are provided by Cloudflare.
+            <strong>Privacy &amp; Cookies:</strong> This site sets no advertising or tracking cookies. Hosting, security filtering (which may use strictly necessary security cookies), and cookieless analytics are provided by Cloudflare.<br><br>
+            <strong>Accessibility:</strong> We aim to keep this site readable and usable with a keyboard and screen reader. If you run into an accessibility issue or need any information in another format, email <a href="mailto:agentbuynetwork@gmail.com">agentbuynetwork@gmail.com</a>. Last checked: December 19, 2026.
         </div>
     </footer>
 
